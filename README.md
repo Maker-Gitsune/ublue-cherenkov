@@ -10,9 +10,12 @@ It exists because layering/swapping that many packages on the uBlue Sericea imag
  - `cherenkov-virtalia` -  the previous but with `libvirt`/`qemu` installed
 
 <details>
-<summary>## disabled images</summary>
+<summary>disabled images</summary>
+
  - `cherenkov` - a minimal NiriWM+Waybar setup intended for general desktop use
+
  - `cherenkov-virt` -  the above but with `libvirt`/`qemu` installed
+
 </details>
 
 ## Notable packages/features (check [the recipes](./recipes) for more information):
