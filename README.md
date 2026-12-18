@@ -6,10 +6,15 @@ ublue-cherenkov is a family of customized Universal Blue images featuring a mini
 
 It exists because layering/swapping that many packages on the uBlue Sericea image would make updating longer/more complex (also because that specific image [is no longer a thing](https://github.com/ublue-os/main/issues/927) so it could not have been used as a base either).
 ## Available images:
- - `cherenkov` - a minimal NiriWM+Waybar setup intended for general desktop use
- - `cherenkov-virt` -  the above but with `libvirt`/`qemu` installed
  - `cherenkov-noctalia` -  the first one but with Noctalia shell instead of `waybar` and co.
  - `cherenkov-virtalia` -  the previous but with `libvirt`/`qemu` installed
+
+<details>
+<summary>## disabled images</summary>
+ - `cherenkov` - a minimal NiriWM+Waybar setup intended for general desktop use
+ - `cherenkov-virt` -  the above but with `libvirt`/`qemu` installed
+</details>
+
 ## Notable packages/features (check [the recipes](./recipes) for more information):
  - Window manager - NiriWM
  - Desktop/interface:
@@ -111,4 +116,4 @@ cosign verify --key cosign.pub ghcr.io/maker-gitsune/cherenkov
 - image variants
   - [x] virtualization support - added in release 26.09
   - [ ] Nvidia-specific variants? (Not unless I actually have Nvidia hardware to test with.)
-  - [x] with Noctalia shell? - added in release 26.09 
+  - [x] with Noctalia shell? - added in release 26.09
