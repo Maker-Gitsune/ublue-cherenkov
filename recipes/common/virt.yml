@@ -27,6 +27,10 @@ modules:
 
   - type: script
     snippets:
-        - "systemctl enable libvirtd"
-        - "systemctl enable virtnetworkd.service"
-        - "systemctl enable virtqemud.service"
+        # update 12/12/26 - the below changed to specfically use the new/modular daemons per:
+        # https://github.com/sicbite/LIBVIRT_FIX
+        # post-install fixes per https://thelinuxitguy.com/blog/layer-in-qemu-silverblue/ were needed.
+        # hopefully directly using the newer approach makes the above unnecessary.
+        - "systemctl enable virtnetworkd.socket"
+        - "systemctl enable virtqemud.socket"
+        - "systemctl enable virtstoraged.socket"
